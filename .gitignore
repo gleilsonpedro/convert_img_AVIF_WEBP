@@ -1,0 +1,41 @@
+# Ambiente virtual
+venv/
+.venv/
+env/
+.env/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Pastas de saída (ignorar conteúdo mas manter estrutura)
+imagens_originais/
+imagens_convertidas/
+
+# Relatórios e gráficos gerados
+relatorio_compressao.html
+relatorio_compressao.csv
+grafico_comparativo.png
+
+# Arquivos temporários
+*.tmp
+*.temp
+*~
+
+# Outros arquivos gerados
+*.pyc

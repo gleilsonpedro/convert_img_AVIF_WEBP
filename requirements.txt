@@ -1,0 +1,7 @@
+pillow 
+pillow-avif-plugin
+scikit-image
+numpy
+pandas
+matplotlib
+jinja2
